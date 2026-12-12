@@ -1,9 +1,9 @@
 Firewalld
 =========
 
-firewalld can be used to manage firewall confoguration on a linux vm.
+firewalld can be used to manage firewall configuration on a linux vm.
 This role configures the firewalld configuration for using PostgreSQL, etcd, stolon-proxy, etc.
-This role is part of PgVillage, which is an opinated PostgreSQL deployment for Virtual Machines.
+This role is part of PgVillage, which is an opinionated PostgreSQL deployment for Virtual Machines.
 
 Requirements
 ------------

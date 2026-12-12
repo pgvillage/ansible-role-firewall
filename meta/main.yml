@@ -4,7 +4,7 @@ galaxy_info:
   role_name: firewall
   author: S. Mannem
   description: |
-    firewalld can be used to manage firewall confoguration on a linux vm.
+    firewalld can be used to manage firewall configuration on a linux vm.
     This role configures the firewalld configuration for using PostgreSQL, etcd, stolon-proxy, etc.
   company: Nibble-IT
 
